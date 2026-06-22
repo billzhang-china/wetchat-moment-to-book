@@ -1,10 +1,6 @@
 # wetchat-moment-to-book
 微信朋友圈截图成书工具
 
-抱歉抱歉，是我理解错了！我把中英双语的 README.md 分开写了。
-现在我把**中文版和英文版完整合并在同一个 README.md 文件里**。在 GitHub 上，大家通常会把英文放在前面，中文放在后面（或者反过来），并加上顶部导航。
-你可以直接复制下面框里的**全部内容**，直接粘贴到你 GitHub 仓库的 README.md 文件中：
-```markdown
 # 🚀 WeChat Moments Seamless Long Screenshot Tool | 微信朋友圈无缝长截图自动化录入工具
 
 A Python-based automation tool driven by Gemini to capture and seamlessly stitch WeChat Moments into long screenshots. Perfectly compatible with WeChat PC v4.1+ and immune to layout changes using pure Computer Vision.
